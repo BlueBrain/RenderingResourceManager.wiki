@@ -21,7 +21,7 @@ Bob is a scientist working for the BBP. He has run a simulation after tweaking s
 
 The following basic use cases assume that the 3d models are already loaded into the Data Source, and that Bob know the URL pointing to those models.
 
-## Generate JPEG synchronously, the cumbersome way
+## Generate JPEG synchronously
 
 1. Bob uses the IG (Image Generator) API to generate a raw image from the 3d data he previously stored in the DS. For this Bob provides the URL of the 3d data to the IG web service. The IS returns a 302 with the URL of the raw image generated
 2. Bob uses the encoder API to generate a JPG from the raw data he just created. For that Bob must provide the URL of the raw image he wants to convert. As a result, the API returns yet another URL with the final image in its final state.
@@ -30,7 +30,7 @@ The following basic use cases assume that the 3d models are already loaded into 
 
 With this approach there would be huge amounts of data being moved back and forth, this would obviously not be a good solution.
 
-## Generate JPEG synchronously, the nice way
+## Generate JPEG synchronously
 Bob uses a higher level rendering API.
 
 1. Bob uses a render API (POST method with 3d model + desired parameters) to define his needs and receives a URL pointing to the JPEG generated from his 3d data and rendering configuration.
