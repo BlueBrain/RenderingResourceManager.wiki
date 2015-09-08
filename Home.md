@@ -76,6 +76,7 @@ All these basic building blocks will be used to build more advanced applications
 
 In this architecture there are two public APIs offering basic rendering and data storage services. These public APIs are meant to be used by "external" customers, to render or build more advanced applications on top of them. Internally there are APIs for the Rendering Resources Management (RRM), and the Rendering Resources (RR).
 
+![Technical Architecture]( /documentation/images/TechnicalArchitecture.jpg)
 
 Figure 1: Rendering web services architecture
 
